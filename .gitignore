@@ -1,0 +1,35 @@
+# Node / Dependency folders
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environmental configuration keys
+.env
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Settings files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Gemin/Antigravity generated artifacts/temp files
+.gemini/
+brain/
+scratch/
+task.md
+implementation_plan.md
+walkthrough.md
